@@ -1,0 +1,5 @@
+{"input": "What is LangGraph?", "expected": "LangGraph is a framework for building stateful, multi-agent applications with LLMs", "keywords": ["framework", "stateful", "multi-agent", "LLM"]}
+{"input": "Explain the ReAct pattern", "expected": "ReAct combines reasoning and acting, where the agent reasons about what to do and takes actions using tools", "keywords": ["reasoning", "acting", "tools", "agent"]}
+{"input": "What is a supervisor pattern?", "expected": "A supervisor pattern uses a central agent to coordinate and delegate tasks to specialized worker agents", "keywords": ["supervisor", "central", "delegate", "worker", "agents"]}
+{"input": "How does AutoGen handle multi-agent chat?", "expected": "AutoGen uses GroupChat and Teams for multi-agent conversations with configurable turn-taking", "keywords": ["GroupChat", "Teams", "multi-agent", "turn-taking"]}
+{"input": "What is CrewAI?", "expected": "CrewAI is a role-based framework where agents have roles, goals, and backstories to collaborate on tasks", "keywords": ["role-based", "agents", "goals", "backstories", "tasks"]}

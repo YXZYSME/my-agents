@@ -1,0 +1,13 @@
+name: coder
+description: Code generation and refactoring agent
+model: gpt-4o
+temperature: 0.0
+max_tokens: 8192
+tools:
+  - code_executor
+  - file_manager
+settings:
+  default_language: python
+  auto_format: true
+  auto_test: true
+  max_file_size_kb: 500

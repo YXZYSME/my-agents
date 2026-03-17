@@ -1,0 +1,14 @@
+name: reviewer
+description: Code review and quality assurance agent
+model: gpt-4o
+temperature: 0.0
+max_tokens: 4096
+tools:
+  - code_executor
+  - file_manager
+settings:
+  strict_mode: false
+  auto_run_tests: true
+  check_types: true
+  check_security: true
+  check_style: true

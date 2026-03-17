@@ -1,0 +1,13 @@
+name: researcher
+description: Information gathering and analysis agent
+model: gpt-4o
+temperature: 0.1
+max_tokens: 4096
+tools:
+  - web_search
+  - file_manager
+settings:
+  search_depth: 5
+  max_sources: 10
+  preferred_source_age_days: 365
+  cross_reference_threshold: 2

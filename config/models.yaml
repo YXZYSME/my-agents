@@ -1,0 +1,41 @@
+# LLM Model Configurations
+#
+# Define model presets for different use cases.
+# Reference these in agent configs by name.
+
+models:
+  gpt-4o:
+    provider: openai
+    model_id: gpt-4o
+    max_tokens: 4096
+    temperature: 0.0
+    description: Best for complex reasoning and tool use
+
+  gpt-4o-mini:
+    provider: openai
+    model_id: gpt-4o-mini
+    max_tokens: 4096
+    temperature: 0.0
+    description: Fast and cost-effective for simple tasks
+
+  claude-sonnet:
+    provider: anthropic
+    model_id: claude-sonnet-4-20250514
+    max_tokens: 4096
+    temperature: 0.0
+    description: Balanced performance and cost
+
+  claude-opus:
+    provider: anthropic
+    model_id: claude-opus-4-20250514
+    max_tokens: 4096
+    temperature: 0.0
+    description: Most capable, best for complex tasks
+
+# Default model selection by task type
+defaults:
+  general: gpt-4o
+  coding: claude-sonnet
+  research: gpt-4o
+  review: claude-sonnet
+  simple: gpt-4o-mini
